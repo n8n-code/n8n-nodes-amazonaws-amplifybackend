@@ -3,14 +3,14 @@ import { defaultDescription } from './resources/default';
 
 export class AmazonawsAmplifybackend implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'amazonaws-amplifybackend',
+		displayName: 'Amazonaws Amplifybackend',
 		name: 'N8nDevAmazonawsAmplifybackend',
 		icon: { light: 'file:./amazonaws-amplifybackend.png', dark: 'file:./amazonaws-amplifybackend.dark.png' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
 		description: 'AWS Amplify Admin API',
-		defaults: { name: 'amazonaws-amplifybackend' },
+		defaults: { name: 'Amazonaws Amplifybackend' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],

@@ -53,9 +53,42 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Default | Post clone backend, Post create backend, Post create backend api, Post create backend auth, Post create backend config, Post create backend storage, Post create token, Post delete backend, Post delete backend api, Post delete backend auth, Post delete backend storage, Post delete token, Post generate backend api models, Post get backend, Post get backend api, Post get backend api models, Post get backend auth, Get backend job, Post update backend job, Post get backend storage, Get token, Post import backend auth, Post import backend storage, Post list backend jobs, Post list s 3 buckets, Post remove all backends, Post remove backend config, Post update backend api, Post update backend auth, Post update backend config, Post update backend storage |
+<details>
+<summary><b>Default</b> (31 operations)</summary>
+
+- Post Clone Backend
+- Post Create Backend
+- Post Create Backend API
+- Post Create Backend Auth
+- Post Create Backend Config
+- Post Create Backend Storage
+- Post Create Token
+- Post Delete Backend
+- Post Delete Backend API
+- Post Delete Backend Auth
+- Post Delete Backend Storage
+- Post Delete Token
+- Post Generate Backend API Models
+- Post Get Backend
+- Post Get Backend API
+- Post Get Backend API Models
+- Post Get Backend Auth
+- Get Backend Job
+- Post Update Backend Job
+- Post Get Backend Storage
+- Get Token
+- Post Import Backend Auth
+- Post Import Backend Storage
+- Post List Backend Jobs
+- Post List S 3 Buckets
+- Post Remove All Backends
+- Post Remove Backend Config
+- Post Update Backend API
+- Post Update Backend Auth
+- Post Update Backend Config
+- Post Update Backend Storage
+
+</details>
 
 ---
 

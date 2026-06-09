@@ -409,7 +409,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": "The app ID.",
@@ -516,7 +516,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"type": "string",
 			"default": "",
@@ -687,7 +687,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": "The app ID.",
@@ -827,7 +827,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": "The app ID.",
@@ -967,7 +967,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": "The app ID.",
@@ -985,7 +985,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Backend Manager App Id",
+			"displayName": "Backend Manager App ID",
 			"name": "backendManagerAppId",
 			"type": "string",
 			"default": "",
@@ -1054,7 +1054,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": "The app ID.",
@@ -1194,7 +1194,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": "The app ID.",
@@ -1256,7 +1256,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": "The app ID.",
@@ -1336,7 +1336,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": "The app ID.",
@@ -1467,7 +1467,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": "The app ID.",
@@ -1573,7 +1573,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": "The app ID.",
@@ -1711,7 +1711,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": "The app ID.",
@@ -1729,7 +1729,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Session Id",
+			"displayName": "Session ID",
 			"name": "sessionId",
 			"required": true,
 			"description": "The session ID.",
@@ -1791,7 +1791,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": "The app ID.",
@@ -1897,7 +1897,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": "The app ID.",
@@ -1984,7 +1984,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": "The app ID.",
@@ -2115,7 +2115,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": "The app ID.",
@@ -2221,7 +2221,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": "The app ID.",
@@ -2327,7 +2327,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": "The app ID.",
@@ -2363,7 +2363,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Job Id",
+			"displayName": "Job ID",
 			"name": "jobId",
 			"required": true,
 			"description": "The ID for the job.",
@@ -2425,7 +2425,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": "The app ID.",
@@ -2461,7 +2461,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Job Id",
+			"displayName": "Job ID",
 			"name": "jobId",
 			"required": true,
 			"description": "The ID for the job.",
@@ -2573,7 +2573,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": "The app ID.",
@@ -2679,7 +2679,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": "The app ID.",
@@ -2697,7 +2697,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Session Id",
+			"displayName": "Session ID",
 			"name": "sessionId",
 			"required": true,
 			"description": "The session ID.",
@@ -2759,7 +2759,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": "The app ID.",
@@ -2795,7 +2795,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Identity Pool Id",
+			"displayName": "Identity Pool ID",
 			"name": "identityPoolId",
 			"type": "string",
 			"default": "",
@@ -2821,7 +2821,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Native Client Id",
+			"displayName": "Native Client ID",
 			"name": "nativeClientId",
 			"type": "string",
 			"default": "",
@@ -2847,7 +2847,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "User Pool Id",
+			"displayName": "User Pool ID",
 			"name": "userPoolId",
 			"type": "string",
 			"default": "",
@@ -2873,7 +2873,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Web Client Id",
+			"displayName": "Web Client ID",
 			"name": "webClientId",
 			"type": "string",
 			"default": "",
@@ -2942,7 +2942,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": "The app ID.",
@@ -3079,7 +3079,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": "The app ID.",
@@ -3165,7 +3165,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Job Id",
+			"displayName": "Job ID",
 			"name": "jobId",
 			"type": "string",
 			"default": "",
@@ -3403,7 +3403,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": "The app ID.",
@@ -3490,7 +3490,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": "The app ID.",
@@ -3552,7 +3552,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": "The app ID.",
@@ -3683,7 +3683,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": "The app ID.",
@@ -3815,7 +3815,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": "The app ID.",
@@ -3902,7 +3902,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "App Id",
+			"displayName": "App ID",
 			"name": "appId",
 			"required": true,
 			"description": "The app ID.",
